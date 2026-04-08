@@ -1,5 +1,6 @@
 ## 📌 Documentation
 - [Project Overview](Project-Overview)
+- [Relase Plan](Relase-Plan)
 
 ## 👀 Meeting Notes
 - [Meeting Notes](Meeting-Notes)
