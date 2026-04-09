@@ -1,7 +1,9 @@
-* Create basic app layout (navigation / pages)
+# Backlogs
+- Create basic app layout (navigation / pages)
+- Implement login flow end-to-end
+- Integrate occupancy feature into main page
+- Ensure frontend-backend connectivity
 
-* Implement login flow end-to-end
+# Sprint 1 Plan
+[Sprint 1 Plan](Sprint-1-Plan)
 
-* Integrate occupancy feature into main page
-
-* Ensure frontend-backend connectivity
