@@ -7,3 +7,5 @@
 # Sprint 1 Plan
 [Sprint 1 Plan](Sprint-1-Plan)
 
+# Sprint 1 Report (Jeongmin Lee)
+[Sprint 1 Report](Sprint-1-Report)
