@@ -5,5 +5,5 @@ This project aims to develop a smart gym assistant application that enhances use
 ## API SPECS
 1. Frontend : React Native
 2. Backend : Python + FastAPI
-3. Database : Firebase Firestore
-4. Authentication : Firebase Auth
+3. Database : Supabase
+4. Authentication : Supabase
