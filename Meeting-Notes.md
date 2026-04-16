@@ -1,7 +1,6 @@
 ## Notes and Summaries for each meeting
 
 ### Week 2
-#### [[TA-Team meeting 0407]]
 #### [[Team meeting 0407]]
 #### [[Team meeting 0409]]
 #### [[Team meeting 0411]]
