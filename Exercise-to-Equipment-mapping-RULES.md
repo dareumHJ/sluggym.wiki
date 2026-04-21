@@ -1,0 +1,1 @@
+This is the document of our RULES on "exercise to equipment mapping"
