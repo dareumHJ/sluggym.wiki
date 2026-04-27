@@ -9,8 +9,11 @@
 #### [[TA-Team meeting 0414]]
 Team meeting 0414 skipped (stand-up done in TA-Team meeting)
 #### [[Team meeting 0416]]
+#### [[Team meeting 0418]]
 
 ### Week 4
+#### [[TA-Team meeting 0421]]
+#### [[Team meeting 0421]]
 
 ### Week 5
 
