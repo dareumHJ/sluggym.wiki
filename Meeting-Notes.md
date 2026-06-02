@@ -20,7 +20,7 @@ Team meeting 0414 skipped (stand-up done in TA-Team meeting)
 #### [[Team meeting 0421]]
 
 ### Week 6
-#### [[TA-Team meeting 0421]]
+#### [[TA-Team meeting 0512]]
 #### [[Team meeting 0514]]
 
 ### Week 7
