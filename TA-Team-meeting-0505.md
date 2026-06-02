@@ -20,3 +20,38 @@ Remaining task is writing tests.
 Heidi volunteered to move the remaining ticket into progress to ensure completion before sprint end.
 Hourly Occupancy Documentation
 Moved to Sprint 4 due to overlap with similar future tasks.
+
+-
+Sprint Priorities:
+US 2.1 availability list implementation
+US 2.4 completion
+US 2.3 if time permits
+
+The team discussed balancing workload against available sprint bandwidth and focusing on features most critical for Sprint 3.
+
+Demo & Deployment Discussion
+After shifting workouts/exercises logic, the frontend is not fully wired yet, causing some UI breakage.
+No deployment updates were available during the meeting.
+
+Process & Documentation Requirements
+The TA emphasized several documentation requirements for the course:
+Create a generalized Definition of Done document for both:
+User stories
+Tasks
+Store documentation in the repository’s docs folder.
+Create a Coding Standards document based on existing industry standards (Google, Airbnb, etc.) for TypeScript/JavaScript projects.
+
+Testing Discussion
+Jeongmin explained the team’s current testing strategy:
+Backend security testing simulating malicious or unauthorized database actions.
+Integration-style tests verifying frontend updates correctly reflect database changes.
+Using the Jest testing framework.
+The TA encouraged:
+Expanding into integration/E2E testing
+Learning test-driven development
+Continuing to improve automated testing quality.
+Additional TA Advice
+The TA recommended:
+Reading Clean Code by Robert Martin
+Learning software architecture, design patterns, and AI agent orchestration
+Participating actively in discussions because modern interviews increasingly value architecture/design knowledge alongside coding ability.
